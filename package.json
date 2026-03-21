@@ -1,5 +1,5 @@
 {
-  "name": "@capi/screen",
+  "name": "@commander-api/screen",
   "version": "0.1.0",
   "type": "module",
   "exports": {
@@ -11,7 +11,7 @@
   "main": "./dist/main.js",
   "types": "./dist/main.d.ts",
   "prepublishOnly": "scriptup build --release && node .github/workflows/ensure-dts-export.js",
-  "repository": "https://github.com/Nano191225/capi-screen",
+  "repository": "https://github.com/Nano191225/capi-screen.git",
   "scripts": {
     "build": "scriptup build --release",
     "watch": "scriptup build --watch"
