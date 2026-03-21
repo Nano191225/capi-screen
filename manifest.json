@@ -1,0 +1,45 @@
+{
+	"format_version": 3,
+	"header": {
+		"name": "@capi/screen-lib",
+		"description": "@capi/screen-lib",
+		"uuid": "8b5201e0-5f58-433c-bc28-96e6e58017b2",
+		"version": "0.1.0",
+		"min_engine_version": "1.26.3"
+	},
+	"metadata": {
+		"authors": [
+			"Nano191225"
+		],
+		"url": "https://github.com/Nano191225/capi-screen",
+		"generated_with": {
+			"nano191225-scriptup": [
+				"1.5.0"
+			]
+		}
+	},
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "d27ffbe4-e448-4714-9061-138a8dc310f5",
+			"version": "0.1.0"
+		},
+		{
+			"type": "script",
+			"uuid": "1150a6b4-34ab-49c9-af0c-9fe4ba60e19c",
+			"version": "0.1.0",
+			"language": "javascript",
+			"entry": "scripts/main.js"
+		}
+	],
+	"dependencies": [
+		{
+			"module_name": "@minecraft/server",
+			"version": "2.6.0-beta"
+		},
+		{
+			"module_name": "@minecraft/server-ui",
+			"version": "2.1.0-beta"
+		}
+	]
+}
