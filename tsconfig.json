@@ -16,7 +16,7 @@
     "noEmit": true,
     "baseUrl": ".",
     "paths": {
-      "@capi/screen": [
+      "capi-screen": [
         "package/main.ts"
       ]
     }

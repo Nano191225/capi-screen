@@ -1,4 +1,4 @@
-# @capi/screen
+# capi-screen
 
 npm library for Commander API Screen.
 You can use in ScriptAPI.

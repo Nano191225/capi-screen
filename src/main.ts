@@ -1,5 +1,5 @@
 import { system, world } from "@minecraft/server";
-import { enqueueScreen, Position } from "@capi/screen";
+import { enqueueScreen, Position } from "capi-screen";
 
 world.afterEvents.chatSend.subscribe((event) => {
     const player = event.sender;
