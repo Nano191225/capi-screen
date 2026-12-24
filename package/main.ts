@@ -61,3 +61,16 @@ function getOrCreate(map: Map<string, Map<string, string>>, id: string): Map<str
     }
     return inner;
 }
+
+export function clearScreen(player: Player, position: Position, index: number = 1): void {
+    const code = position.padStart(2, " ").concat(index.toString());
+    const playerData = data.get(player.id);
+    if (!playerData?.has(code)) return;
+    playerData.delete(code);
+    const playerQueue = queue.get(player.id);
+    playerQueue?.delete(code);
+    if (playerQueue && !playerQueue.size) queue.delete(player.id);
+    player.onScreenDisplay.setTitle(SCREEN_SYMBOL + code);
+}
+
+world.afterEvents.playerLeave.subscribe(({ playerId: id }) => data.delete(id) && queue.delete(id));
