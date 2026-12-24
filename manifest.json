@@ -1,8 +1,8 @@
 {
 	"format_version": 3,
 	"header": {
-		"name": "capi-screen-lib",
-		"description": "capi-screen-lib",
+		"name": "@capi/screen-lib",
+		"description": "@capi/screen-lib",
 		"uuid": "8b5201e0-5f58-433c-bc28-96e6e58017b2",
 		"version": "0.1.0",
 		"min_engine_version": "1.26.3"

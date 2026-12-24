@@ -16,7 +16,7 @@
     "noEmit": true,
     "baseUrl": ".",
     "paths": {
-      "capi-screen": [
+      "@commander-api/screen": [
         "package/main.ts"
       ]
     }
