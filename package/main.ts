@@ -13,7 +13,7 @@ Object.defineProperty(system, "isCapiScreenLoaded", {
 });
 
 export enum Position {
-    Top = " t",
+    Top = "t",
     TopRight = "tr",
     Right = "r",
     BottomRight = "br",
